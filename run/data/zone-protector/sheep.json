@@ -1,0 +1,21 @@
+{
+  "name": "sheep",
+  "world": "minecraft:overworld",
+  "createdBy": "664106cb-7687-35a3-9c4d-4c073a16c423",
+  "min": {
+    "x": 516,
+    "y": 64,
+    "z": 279
+  },
+  "max": {
+    "x": 525,
+    "y": 73,
+    "z": 290
+  },
+  "flags": {
+    "BLOCK_BREAK": true,
+    "BLOCK_PLACE": true,
+    "MOB_DAMAGE": false,
+    "PVP": true
+  }
+}

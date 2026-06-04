@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:fire_charge": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1209,
+      "minecraft:walk_one_cm": 888,
+      "minecraft:total_world_time": 1209,
+      "minecraft:damage_taken": 80,
+      "minecraft:play_time": 1209,
+      "minecraft:time_since_death": 1209
+    }
+  },
+  "DataVersion": 4671
+}

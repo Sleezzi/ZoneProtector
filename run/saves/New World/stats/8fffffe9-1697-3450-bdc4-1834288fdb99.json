@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:cooked_beef": 1,
+      "minecraft:water_bucket": 2,
+      "minecraft:item_frame": 1,
+      "minecraft:bucket": 2,
+      "minecraft:bedrock": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:item_frame": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1305,
+      "minecraft:walk_one_cm": 3565,
+      "minecraft:walk_under_water_one_cm": 95,
+      "minecraft:damage_taken": 10,
+      "minecraft:play_time": 1305,
+      "minecraft:jump": 22,
+      "minecraft:time_since_death": 1305,
+      "minecraft:sprint_one_cm": 517,
+      "minecraft:fall_one_cm": 453,
+      "minecraft:total_world_time": 3093,
+      "minecraft:fly_one_cm": 730,
+      "minecraft:walk_on_water_one_cm": 1552,
+      "minecraft:sneak_time": 6
+    }
+  },
+  "DataVersion": 4671
+}

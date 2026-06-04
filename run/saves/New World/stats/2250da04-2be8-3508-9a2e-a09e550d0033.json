@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:grass_block": 1,
+      "minecraft:water_bucket": 1,
+      "minecraft:repeater": 1,
+      "minecraft:bucket": 1,
+      "minecraft:wooden_shovel": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 514,
+      "minecraft:time_since_rest": 1935,
+      "minecraft:walk_one_cm": 2564,
+      "minecraft:total_world_time": 2125,
+      "minecraft:fly_one_cm": 262,
+      "minecraft:walk_on_water_one_cm": 198,
+      "minecraft:play_time": 1935,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 1935
+    },
+    "minecraft:picked_up": {
+      "minecraft:repeater": 1,
+      "minecraft:oak_button": 1
+    }
+  },
+  "DataVersion": 4671
+}

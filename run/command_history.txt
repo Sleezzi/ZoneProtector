@@ -1,0 +1,47 @@
+/time set day
+/zone wand
+/zone flag
+/zone flag name flag value
+/zone info
+/zone info wand
+/zone create name
+/zone wand
+/zone create spawn
+/zone delete spawn
+/zone create cube
+/zone list
+/zone delete cube
+/zone create CUBE
+/zone delete CUBE
+/zone create CUBE
+/zone info cube
+/zone delete cube
+/zone delete sheep
+/zone create sheep
+/zone info sheep
+/zone flag sheep MOB_DAMAGE false
+/playsound minecraft:entity.arrow.hit player @s ~ ~ ~ 99999999999999999999999
+/playsound minecraft:entity.arrow.hit_player player @s ~ ~ ~ 99999999999999999999999
+/playsound minecraft:entity.arrow.hit_player player @s ~ ~ ~ 1
+/playsound minecraft:entity.arrow.hit_player player @s ~ ~ ~ 0.5
+/playsound minecraft:entity.arrow.hit_player player @s ~ ~ ~ 5
+/playsound minecraft:entity.arrow.hit_player player @s ~ ~ ~ 5000
+/playsound minecraft:entity.arrow.hit_player player @s ~ ~ ~ 1
+/playsound minecraft:entity.allay.ambient_with_item player @s ~ ~ ~ 1
+/playsound minecraft:entity.allay.hurt player @s ~ ~ ~ 1
+/kill 93c5a73d-307a-403b-9e8a-8c8c271ebfc5
+/give @s minecraft:command_block
+/kill 0c2725db-9fbe-4c7b-9688-d1fd473457ad
+/zone wand
+/effect clear
+/zone wand
+/zone delete sheep
+/zone list
+/zone create test
+/zone delete test
+/zone create test
+/effect clear
+/zone list
+/zone flag test PVP true
+/zone list
+/zone delete test

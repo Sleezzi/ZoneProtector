@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:dirt": 8,
+      "minecraft:grass_block": 14
+    },
+    "minecraft:used": {
+      "minecraft:pumpkin": 1,
+      "minecraft:grass_block": 24,
+      "minecraft:cooked_beef": 1,
+      "minecraft:water_bucket": 1,
+      "minecraft:bucket": 1,
+      "minecraft:dirt": 1,
+      "minecraft:cherry_sapling": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 6220,
+      "minecraft:walk_one_cm": 8706,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 80,
+      "minecraft:play_time": 6220,
+      "minecraft:jump": 97,
+      "minecraft:time_since_death": 6220,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 4886,
+      "minecraft:fall_one_cm": 2800,
+      "minecraft:total_world_time": 6256,
+      "minecraft:fly_one_cm": 7029,
+      "minecraft:crouch_one_cm": 959,
+      "minecraft:sneak_time": 514
+    },
+    "minecraft:dropped": {
+      "minecraft:grass_block": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:lead": 2,
+      "minecraft:dirt": 22,
+      "minecraft:grass_block": 2
+    }
+  },
+  "DataVersion": 4671
+}

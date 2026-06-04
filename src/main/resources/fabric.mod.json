@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "zoneprotector",
+	"version": "${version}",
+	"name": "ZoneProtector",
+	"description": "This mod allows you to protect areas from player destruction. Admins can select areas to be protected, preventing players from breaking or placing blocks within them.",
+	"authors": [
+		"Sleezzi"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/zoneprotector/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fr.sleezzi.zoneprotector.ZoneProtector"
+		],
+		"fabric-datagen": [
+			"fr.sleezzi.zoneprotector.ZoneProtectorDataGenerator"
+		],
+		"client": [
+			"fr.sleezzi.zoneprotector.ZoneProtectorClient"
+		]
+	},
+	"mixins": [
+		"zoneprotector.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.6",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

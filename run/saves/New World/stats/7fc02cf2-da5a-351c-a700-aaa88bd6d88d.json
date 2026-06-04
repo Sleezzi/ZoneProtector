@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:open_chest": 2,
+      "minecraft:time_since_rest": 889,
+      "minecraft:fall_one_cm": 650,
+      "minecraft:walk_one_cm": 1371,
+      "minecraft:total_world_time": 2145,
+      "minecraft:leave_game": 1,
+      "minecraft:crouch_one_cm": 214,
+      "minecraft:sneak_time": 108,
+      "minecraft:play_time": 889,
+      "minecraft:jump": 18,
+      "minecraft:time_since_death": 889
+    },
+    "minecraft:used": {
+      "minecraft:stone_bricks": 1,
+      "minecraft:oak_door": 1
+    }
+  },
+  "DataVersion": 4671
+}

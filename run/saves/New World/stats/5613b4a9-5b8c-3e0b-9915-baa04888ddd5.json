@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 4088,
+      "minecraft:walk_one_cm": 5246,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 100,
+      "minecraft:play_time": 4088,
+      "minecraft:jump": 109,
+      "minecraft:time_since_death": 4088,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 6627,
+      "minecraft:fall_one_cm": 4000,
+      "minecraft:total_world_time": 4935,
+      "minecraft:fly_one_cm": 8474,
+      "minecraft:crouch_one_cm": 1034,
+      "minecraft:sneak_time": 266
+    },
+    "minecraft:dropped": {
+      "zoneprotector:zone-selector": 1
+    },
+    "minecraft:mined": {
+      "minecraft:dirt": 1,
+      "minecraft:brown_wool": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:dirt": 22,
+      "minecraft:brown_wool": 1,
+      "zoneprotector:zone-selector": 1
+    },
+    "minecraft:used": {
+      "minecraft:brown_wool": 1,
+      "minecraft:dirt": 3
+    }
+  },
+  "DataVersion": 4671
+}

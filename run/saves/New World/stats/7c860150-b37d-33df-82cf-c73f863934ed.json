@@ -1,0 +1,39 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 481,
+      "minecraft:walk_one_cm": 7311,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 790,
+      "minecraft:damage_dealt": 10,
+      "minecraft:play_time": 18928,
+      "minecraft:jump": 74,
+      "minecraft:time_since_death": 447,
+      "minecraft:sprint_one_cm": 2923,
+      "minecraft:fall_one_cm": 10988,
+      "minecraft:total_world_time": 20572,
+      "minecraft:fly_one_cm": 9659,
+      "minecraft:crouch_one_cm": 344,
+      "minecraft:sneak_time": 187,
+      "minecraft:deaths": 1
+    },
+    "minecraft:killed": {
+      "minecraft:sheep": 1
+    },
+    "minecraft:used": {
+      "minecraft:repeating_command_block": 1,
+      "minecraft:stone_bricks": 31,
+      "minecraft:command_block": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:stone_bricks": 30,
+      "minecraft:repeating_command_block": 1,
+      "minecraft:white_wool": 1,
+      "minecraft:grass_block": 1,
+      "minecraft:command_block": 1,
+      "minecraft:mutton": 2
+    }
+  },
+  "DataVersion": 4671
+}

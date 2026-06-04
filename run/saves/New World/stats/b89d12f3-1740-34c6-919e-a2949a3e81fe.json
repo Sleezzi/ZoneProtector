@@ -1,0 +1,40 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 10903,
+      "minecraft:walk_one_cm": 3656,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 60,
+      "minecraft:play_time": 10903,
+      "minecraft:jump": 28,
+      "minecraft:time_since_death": 10903,
+      "minecraft:drop": 1,
+      "minecraft:use_cauldron": 1,
+      "minecraft:sprint_one_cm": 888,
+      "minecraft:fill_cauldron": 1,
+      "minecraft:fall_one_cm": 1450,
+      "minecraft:total_world_time": 18825,
+      "minecraft:fly_one_cm": 1650,
+      "minecraft:walk_on_water_one_cm": 133
+    },
+    "minecraft:dropped": {
+      "minecraft:repeater": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:repeater": 1
+    },
+    "minecraft:used": {
+      "minecraft:oak_shelf": 1,
+      "minecraft:water_bucket": 6,
+      "minecraft:repeater": 1,
+      "minecraft:flint_and_steel": 5,
+      "minecraft:note_block": 1,
+      "minecraft:bucket": 6,
+      "minecraft:candle": 1,
+      "minecraft:bell": 1,
+      "minecraft:cauldron": 1,
+      "minecraft:composter": 1
+    }
+  },
+  "DataVersion": 4671
+}

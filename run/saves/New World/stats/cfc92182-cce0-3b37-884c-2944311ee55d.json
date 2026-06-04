@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:shulker_shell": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:oak_boat": 1,
+      "minecraft:shulker_shell": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 49930,
+      "minecraft:walk_one_cm": 9810,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 70,
+      "minecraft:play_time": 49930,
+      "minecraft:damage_dealt": 76,
+      "minecraft:jump": 130,
+      "minecraft:time_since_death": 49930,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 4545,
+      "minecraft:open_chest": 2,
+      "minecraft:fall_one_cm": 7300,
+      "minecraft:total_world_time": 49944,
+      "minecraft:fly_one_cm": 4943,
+      "minecraft:crouch_one_cm": 539,
+      "minecraft:sneak_time": 341
+    },
+    "minecraft:used": {
+      "minecraft:black_concrete": 1,
+      "minecraft:shulker_spawn_egg": 1,
+      "minecraft:flint_and_steel": 2,
+      "minecraft:sheep_spawn_egg": 1,
+      "minecraft:oak_boat": 1
+    }
+  },
+  "DataVersion": 4671
+}

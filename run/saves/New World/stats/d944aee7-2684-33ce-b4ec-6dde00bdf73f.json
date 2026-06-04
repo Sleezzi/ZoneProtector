@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:dirt": 1
+    },
+    "minecraft:used": {
+      "minecraft:water_bucket": 2,
+      "minecraft:bucket": 2,
+      "minecraft:dirt": 1
+    },
+    "minecraft:mined": {
+      "minecraft:dirt": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 269,
+      "minecraft:time_since_rest": 752,
+      "minecraft:fall_one_cm": 450,
+      "minecraft:walk_one_cm": 1143,
+      "minecraft:total_world_time": 752,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 1116,
+      "minecraft:play_time": 752,
+      "minecraft:jump": 11,
+      "minecraft:time_since_death": 752
+    }
+  },
+  "DataVersion": 4671
+}

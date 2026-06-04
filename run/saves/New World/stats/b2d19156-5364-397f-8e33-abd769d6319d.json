@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:stone_bricks": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 315,
+      "minecraft:fall_one_cm": 1000,
+      "minecraft:walk_one_cm": 576,
+      "minecraft:total_world_time": 315,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 26,
+      "minecraft:play_time": 315,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 315
+    }
+  },
+  "DataVersion": 4671
+}
